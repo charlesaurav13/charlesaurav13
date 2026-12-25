@@ -2,7 +2,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/saurav7109/) · [CodeChef](https://www.codechef.com/users/chsaurav_13) · [Portfolio source](https://github.com/charlesaurav13/Porfolio_Saurav) · [All repositories](https://github.com/charlesaurav13?tab=repositories)
 
-# Hi, I’m Saurav Pandey 👋
+# Hi, I’m Saurav
 
 I’m a data engineer with experience at **ZS Associates**. My background is in building data pipelines and ETL workflows. Here on GitHub, I work on document search, machine learning and the web apps that put those models in front of people.
 
